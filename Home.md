@@ -2,6 +2,10 @@
 
 ![AccessDeniedPage](https://github.com/sonertari/UTMFW/blob/master/screenshots/AccessDeniedPage.png)
 
+![DownloadManagerDownloading](https://github.com/sonertari/UTMFW/blob/master/screenshots/DownloadManagerDownloading.png)
+
+![DownloadManagerFileScanned](https://github.com/sonertari/UTMFW/blob/master/screenshots/DownloadManagerFileScanned.png)
+
 ![WebFilterAccessLogs](https://github.com/sonertari/UTMFW/blob/master/screenshots/WebFilterAccessLogs.png)
 
 ![WebFilterStatistics](https://github.com/sonertari/UTMFW/blob/master/screenshots/WebFilterStatistics.png)
