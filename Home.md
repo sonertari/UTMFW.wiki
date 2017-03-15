@@ -17,3 +17,5 @@
 ![SystemGraphsCPU](https://github.com/sonertari/UTMFW/blob/master/screenshots/SystemGraphsCPU.png)
 
 ![SystemInfo_Turkish](https://github.com/sonertari/UTMFW/blob/master/screenshots/SystemInfo_Turkish.png)
+
+![WebFilterBlocksAdv](https://github.com/sonertari/UTMFW/blob/master/screenshots/WebFilterBlocksAdv.png)
