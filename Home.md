@@ -1,5 +1,7 @@
 ##Here are a couple of screenshots of UTMFW:
 
+![SSLproxyInfo](https://github.com/sonertari/UTMFW/blob/master/screenshots/SSLproxyInfo.png)
+
 ![AccessDeniedPage](https://github.com/sonertari/UTMFW/blob/master/screenshots/AccessDeniedPage.png)
 
 ![DownloadManagerDownloading](https://github.com/sonertari/UTMFW/blob/master/screenshots/DownloadManagerDownloading.png)
