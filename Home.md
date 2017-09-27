@@ -1,5 +1,7 @@
 ##Here are a couple of screenshots of UTMFW:
 
+![StatsPieChart](https://github.com/sonertari/UTMFW/blob/master/screenshots/StatsPieChart.png)
+
 ![SSLproxyInfo](https://github.com/sonertari/UTMFW/blob/master/screenshots/SSLproxyInfo.png)
 
 ![AccessDeniedPage](https://github.com/sonertari/UTMFW/blob/master/screenshots/AccessDeniedPage.png)
