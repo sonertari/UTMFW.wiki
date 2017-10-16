@@ -1,4 +1,4 @@
-##Here are a couple of screenshots of UTMFW:
+## Here are a couple of screenshots of UTMFW:
 
 ![StatsPieChart](https://github.com/sonertari/UTMFW/blob/master/screenshots/StatsPieChart.png)
 
