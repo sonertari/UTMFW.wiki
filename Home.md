@@ -12,8 +12,6 @@
 
 ![WebFilterStatistics](https://github.com/sonertari/UTMFW/blob/master/screenshots/WebFilterStatistics.png)
 
-![WebFilterInfo](https://github.com/sonertari/UTMFW/blob/master/screenshots/WebFilterInfo.png)
-
 ![VirusScannerDBConfig](https://github.com/sonertari/UTMFW/blob/master/screenshots/VirusScannerDBConfig.png)
 
 ![SystemGraphsCPU](https://github.com/sonertari/UTMFW/blob/master/screenshots/SystemGraphsCPU.png)
